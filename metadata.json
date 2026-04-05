@@ -1,0 +1,5 @@
+{
+  "name": "Viza Property Management",
+  "description": "Modernized property management platform for Hoboken and Jersey City, featuring rental and HOA management services.",
+  "requestFramePermissions": ["geolocation"]
+}
