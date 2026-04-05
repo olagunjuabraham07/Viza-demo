@@ -3,8 +3,10 @@ import Hero from '@/components/Hero';
 import Services from '@/components/Services';
 import Testimonials from '@/components/Testimonials';
 import ContactSection from '@/components/ContactSection';
+import AffiliatePartners from '@/components/AffiliatePartners';
+import InstagramFeed from '@/components/InstagramFeed';
 import { motion } from 'motion/react';
-import { ExternalLink, Newspaper } from 'lucide-react';
+import { ExternalLink, Newspaper, ArrowRight } from 'lucide-react';
 
 export default function Home() {
   return (
@@ -44,6 +46,8 @@ export default function Home() {
 
       <Services />
       
+      <AffiliatePartners />
+
       {/* About Section Snippet */}
       <section className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -93,18 +97,28 @@ export default function Home() {
                   </div>
                 ))}
               </div>
-              <a
-                href="/team"
-                className="inline-flex items-center space-x-2 bg-navy-900 hover:bg-navy-800 text-white px-8 py-4 rounded-xl font-bold transition-all shadow-lg shadow-navy-900/20"
-              >
-                <span>Meet Our Team</span>
-                <ExternalLink className="w-5 h-5" />
-              </a>
+              <div className="flex flex-wrap gap-4">
+                <a
+                  href="/team"
+                  className="inline-flex items-center space-x-2 bg-navy-900 hover:bg-navy-800 text-white px-8 py-4 rounded-xl font-bold transition-all shadow-lg shadow-navy-900/20"
+                >
+                  <span>Meet Our Team</span>
+                  <ExternalLink className="w-5 h-5" />
+                </a>
+                <a
+                  href="/rental-management"
+                  className="inline-flex items-center space-x-2 bg-white hover:bg-navy-50 text-navy-900 px-8 py-4 rounded-xl font-bold border border-navy-200 transition-all shadow-sm group"
+                >
+                  <span>Learn More</span>
+                  <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                </a>
+              </div>
             </motion.div>
           </div>
         </div>
       </section>
 
+      <InstagramFeed />
       <Testimonials />
       <ContactSection />
     </main>
